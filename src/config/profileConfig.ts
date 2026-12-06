@@ -12,7 +12,7 @@ export const profileConfig: ProfileConfig = {
 	name: "Ritsura",
 
 	// 个人签名
-	bio: "Amor Fati.",
+	bio: "搜寻白毛ing...",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons
